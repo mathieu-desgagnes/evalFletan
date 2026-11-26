@@ -4,6 +4,8 @@
 #'
 #' @param ziff data.frame() produit par la fonction `lireZiff()`
 #'
+#' @export
+#'
 #' @return ?
 #'
 calculer_deb_ziff <- function(ziff) {

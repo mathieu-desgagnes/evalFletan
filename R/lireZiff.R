@@ -26,6 +26,8 @@
 #' @importFrom  readxl read_excel
 #' @import  lubridate
 #'
+#' @export
+#'
 #' @return un `data.frame` des ziff lus
 #'
 #' @examples à compléter
