@@ -2,16 +2,18 @@
 #'
 #' @param dir_sauvegarde_locale chemin vers la sauvegarde locale des données importées
 #'
-#' @returns
+#' @returns à compléter
 #' @export
 #'
-#' @examples
-prep_donnees <- function(dir_sauvegarde_locale) {
+#' @examples à compléter
+prep_donnees <- function(dir_sauvegarde_locale, laquelle = c('ziff')) {
   ## ziff
-  ziff <- lireZiff(
-    no_espece = 130,
-    dir_sauvegarde_locale = dir_sauvegarde_locale
-  )
+  if ('ziff' %in% laquelle) {
+    ziff <- lireZiff(
+      no_espece = 130,
+      dir_sauvegarde_locale = dir_sauvegarde_locale
+    )
+  }
 
   ## débarquements
   ## gestion des pêches

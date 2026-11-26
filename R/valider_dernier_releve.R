@@ -9,10 +9,10 @@
 #'
 #' @import PSEtoDataframe
 #'
-#' @returns
+#' @returns à compléter
 #' @export
 #'
-#' @examples
+#' @examples à compléter
 valider_dernier_releve <- function(no_source = 35) {
   conn <- PSEtoDataframe::connect_to_db(
     "PSE",

@@ -6,7 +6,6 @@ Description: Ce package interroges les bases de données, fait le traitement ini
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 URL: https://github.com/mathieu-desgagnes/evalFletan
 BugReports: https://github.com/mathieu-desgagnes/evalFletan/issues
 Suggests: 
@@ -16,3 +15,4 @@ Imports:
     data.table,
     lubridate,
     readxl
+Config/roxygen2/version: 8.0.0

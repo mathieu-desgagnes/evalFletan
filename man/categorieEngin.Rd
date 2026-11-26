@@ -4,13 +4,10 @@
 \alias{categorieEngin}
 \title{Détermine une catégorie d'engin de pêche selon les numéros d'engins.}
 \usage{
-categorieEngin(x)
-}
-\arguments{
-\item{x}{un vecteur de numéros d'engins à classifier en catégories}
+categorieEngin(numeric = TRUE)
 }
 \value{
-une table en trois colonnes des catégories d'engin, soit le nom du type d'engin, l'étiquette en francais et l'étiquette en anglais
+une table en 4 colonnes des catégories d'engin, soit le nom du type d'engin, l'étiquette en francais et l'étiquette en anglais
 }
 \description{
 Détermine une catégorie d'engin de pêche selon les numéros d'engins.
