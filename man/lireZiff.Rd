@@ -47,3 +47,6 @@ Cette version de la fonction offre la possibilité d'enregistrer localement le r
 
 Note: À faire, valider si les opano sont correct pour toutes les années. Valider les "4Ru" si on met dans "4R"
 }
+\examples{
+à compléter
+}

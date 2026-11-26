@@ -9,6 +9,12 @@ prep_donnees(dir_sauvegarde_locale, laquelle = c("ziff"))
 \arguments{
 \item{dir_sauvegarde_locale}{chemin vers la sauvegarde locale des données importées}
 }
+\value{
+à compléter
+}
 \description{
 Importation et préparation des données liées à l'évaluation de stock de flétan de l'Atlantique
+}
+\examples{
+à compléter
 }

@@ -6,6 +6,9 @@
 \usage{
 valider_dernier_releve(no_source = 35)
 }
+\value{
+à compléter
+}
 \description{
 Cette fonction est utilisée pour retracer les porblèmes avec les données entrées en mer
 sur les relevés au chalut du MPO. Cette étape est généralement complétée avant le transfert
@@ -14,4 +17,7 @@ des données sur les bases oracle.
 \details{
 Cette version de la fonction utilise les fonctionnalité du package \code{pse_to_dataframe} pour
 accéder aux données
+}
+\examples{
+à compléter
 }
