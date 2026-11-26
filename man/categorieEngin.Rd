@@ -12,3 +12,6 @@ une table en 4 colonnes des catégories d'engin, soit le nom du type d'engin, l'
 \description{
 Détermine une catégorie d'engin de pêche selon les numéros d'engins.
 }
+\examples{
+à compléter
+}

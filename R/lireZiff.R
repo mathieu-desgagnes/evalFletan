@@ -381,7 +381,7 @@ lireZiff <- function(
 #' @returns une table en 4 colonnes des catégories d'engin, soit le nom du type d'engin, l'étiquette en francais et l'étiquette en anglais
 #' @export
 #'
-#' @examples
+#' @examples à compléter
 categorieEngin <- function(numeric = TRUE) {
   ##
   if (numeric) {
